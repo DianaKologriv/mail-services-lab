@@ -1,0 +1,2 @@
+MAILBOXES: [b'(\\HasNoChildren \\Drafts) "." Drafts', b'(\\HasNoChildren \\Junk) "." Junk', b'(\\HasNoChildren \\Trash) "." Trash', b'(\\HasNoChildren \\Sent) "." Sent', b'(\\HasNoChildren) "." INBOX']
+MESSAGES: [b'1 2']

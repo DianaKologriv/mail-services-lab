@@ -1,0 +1,28 @@
+services:
+  mail:
+    image: docker.io/mailserver/docker-mailserver:latest
+    container_name: mail
+    hostname: mail
+    domainname: local.test
+    ports:
+      - "587:587"
+      - "143:143"
+    environment:
+      - ENABLE_IMAP=1
+      - ENABLE_POP3=0
+      - ENABLE_CLAMAV=0
+      - ENABLE_FAIL2BAN=0
+      - SSL_TYPE=
+    volumes:
+      - maildata:/var/mail
+      - mailstate:/var/mail-state
+      - maillogs:/var/log/mail
+      - ./config:/tmp/docker-mailserver
+    cap_add:
+      - NET_ADMIN
+    restart: unless-stopped
+
+volumes:
+  maildata:
+  mailstate:
+  maillogs:

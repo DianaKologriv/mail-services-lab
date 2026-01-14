@@ -1,0 +1,75 @@
+2026-01-14 12:09:45+00:00 INFO  start-mailserver.sh: Welcome to docker-mailserver v15.1.0
+2026-01-14 12:09:45+00:00 INFO  start-mailserver.sh: Checking configuration
+2026-01-14 12:09:45+00:00 INFO  start-mailserver.sh: Configuring mail server
+2026-01-14 12:11:46,761 WARN exited: mailserver (exit status 1; not expected)
+2026-01-14 12:11:46,762 WARN received SIGTERM indicating exit request
+2026-01-14 12:11:48+00:00 INFO  start-mailserver.sh: Welcome to docker-mailserver v15.1.0
+2026-01-14 12:11:48+00:00 INFO  start-mailserver.sh: Checking configuration
+2026-01-14 12:11:48+00:00 INFO  start-mailserver.sh: Configuring mail server
+2026-01-14 12:12:28+00:00 INFO  start-mailserver.sh: Starting daemons
+2026-01-14 12:12:30+00:00 INFO  start-mailserver.sh: mail.local.test is up and running
+2026-01-14T12:12:29.350417+00:00 mail dovecot: master: Dovecot v2.3.19.1 (9b53102964) starting up for imap, lmtp (core dumps disabled)
+2026-01-14T12:12:29.686248+00:00 mail opendkim[740]: OpenDKIM Filter v2.11.0 starting (args: -f)
+2026-01-14T12:12:29.828047+00:00 mail opendmarc[749]: OpenDMARC Filter v1.4.2 starting (args: -f -p inet:8893@localhost -P /var/run/opendmarc/opendmarc.pid)
+2026-01-14T12:12:29.828056+00:00 mail opendmarc[749]: additional trusted authentication services: mail.local.test
+2026-01-14T12:12:30.451057+00:00 mail postfix/postfix-script[853]: starting the Postfix mail system
+2026-01-14T12:12:30.456595+00:00 mail postfix/master[854]: daemon started -- version 3.7.11, configuration /etc/postfix
+2026-01-14T12:12:30.968789+00:00 mail amavis[804]: starting. /usr/sbin/amavisd at mail.local.test amavis-2.13.0 (20230106), Unicode aware, LC_CTYPE="C.UTF-8"
+2026-01-14T12:12:30.968820+00:00 mail amavis[804]: perl=5.036000, user=, EUID: 999 (999);  group=(), EGID: 999 999 (999 999)
+2026-01-14T12:12:30.989223+00:00 mail amavis[804]: Net::Server: Group Not Defined.  Defaulting to EGID '999 999'
+2026-01-14T12:12:30.989252+00:00 mail amavis[804]: Net::Server: User Not Defined.  Defaulting to EUID '999'
+2026-01-14T12:12:30.995096+00:00 mail amavis[804]: No ext program for   .zoo, tried: zoo
+2026-01-14T12:12:30.995184+00:00 mail amavis[804]: No ext program for   .doc, tried: ripole
+2026-01-14T12:12:30.995585+00:00 mail amavis[804]: No ext program for   .zst, tried: unzstd
+2026-01-14T12:12:30.995609+00:00 mail amavis[804]: No decoder for       .F   
+2026-01-14T12:12:30.995616+00:00 mail amavis[804]: No decoder for       .doc 
+2026-01-14T12:12:30.995623+00:00 mail amavis[804]: No decoder for       .zoo 
+2026-01-14T12:12:30.995628+00:00 mail amavis[804]: No decoder for       .zst 
+2026-01-14T12:16:29.777687+00:00 mail postfix/submission/smtpd[1264]: connect from unknown[172.18.0.1]
+2026-01-14T12:16:29.818365+00:00 mail postfix/submission/smtpd[1264]: C7C80E6D9B: client=unknown[172.18.0.1], sasl_method=PLAIN, sasl_username=testuser@local.test
+2026-01-14T12:16:29.819342+00:00 mail postfix/sender-cleanup/cleanup[1269]: C7C80E6D9B: replace: header MIME-Version: 1.0 from unknown[172.18.0.1]; from=<testuser@local.test> to=<testuser@local.test> proto=ESMTP helo=<[127.0.0.1]>: MIME-Version: 1.0
+2026-01-14T12:16:29.819350+00:00 mail postfix/sender-cleanup/cleanup[1269]: C7C80E6D9B: message-id=<>
+2026-01-14T12:16:29.859764+00:00 mail opendkim[740]: C7C80E6D9B: no signing table match for 'testuser@local.test'
+2026-01-14T12:16:29.860523+00:00 mail opendkim[740]: C7C80E6D9B: no signature data
+2026-01-14T12:16:29.862420+00:00 mail postfix/qmgr[856]: C7C80E6D9B: from=<testuser@local.test>, size=227, nrcpt=1 (queue active)
+2026-01-14T12:16:29.863268+00:00 mail postfix/submission/smtpd[1264]: disconnect from unknown[172.18.0.1] ehlo=1 auth=1 mail=1 rcpt=1 data=1 quit=1 commands=6
+2026-01-14T12:16:29.982689+00:00 mail postfix/smtpd-amavis/smtpd[1272]: connect from localhost[127.0.0.1]
+2026-01-14T12:16:29.986899+00:00 mail postfix/smtpd-amavis/smtpd[1272]: F0EDCE6DE2: client=localhost[127.0.0.1]
+2026-01-14T12:16:29.988608+00:00 mail postfix/cleanup[1273]: F0EDCE6DE2: message-id=<DSND0NIInd5QJ-R@mail.local.test>
+2026-01-14T12:16:29.992513+00:00 mail postfix/qmgr[856]: F0EDCE6DE2: from=<>, size=2343, nrcpt=1 (queue active)
+2026-01-14T12:16:29.995845+00:00 mail amavis[905]: (00905-01) Blocked BAD-HEADER-0 {BouncedInbound,Quarantined}, [172.18.0.1]:38106 <testuser@local.test> -> <testuser@local.test>, quarantine: D/badh-D0NIInd5QJ-R, Queue-ID: C7C80E6D9B, mail_id: D0NIInd5QJ-R, Hits: -, size: 193, 120 ms
+2026-01-14T12:16:29.996882+00:00 mail postfix/smtp-amavis/smtp[1270]: C7C80E6D9B: to=<testuser@local.test>, relay=127.0.0.1[127.0.0.1]:10024, delay=0.18, delays=0.05/0.01/0.01/0.12, dsn=2.5.0, status=sent (250 2.5.0 Ok, id=00905-01, BOUNCE)
+2026-01-14T12:16:29.998763+00:00 mail postfix/qmgr[856]: C7C80E6D9B: removed
+2026-01-14T12:16:30.011463+00:00 mail dovecot: lmtp(1275): Connect from local
+2026-01-14T12:16:30.020529+00:00 mail dovecot: lmtp(testuser@local.test)<1275><WjGtAB6JZ2n7BAAAKkcrlA>: sieve: msgid=<DSND0NIInd5QJ-R@mail.local.test>: stored mail into mailbox 'INBOX'
+2026-01-14T12:16:30.020830+00:00 mail postfix/lmtp[1274]: F0EDCE6DE2: to=<testuser@local.test>, relay=mail.local.test[/var/run/dovecot/lmtp], delay=0.04, delays=0.01/0.01/0.01/0.01, dsn=2.0.0, status=sent (250 2.0.0 <testuser@local.test> WjGtAB6JZ2n7BAAAKkcrlA Saved)
+2026-01-14T12:16:30.020922+00:00 mail postfix/qmgr[856]: F0EDCE6DE2: removed
+2026-01-14T12:16:30.021399+00:00 mail dovecot: lmtp(1275): Disconnect from local: Logged out (state=READY)
+2026-01-14T12:19:50.014255+00:00 mail postfix/anvil[1266]: statistics: max connection rate 1/60s for (submission:172.18.0.1) at Jan 14 12:16:29
+2026-01-14T12:19:50.014272+00:00 mail postfix/anvil[1266]: statistics: max connection count 1 for (submission:172.18.0.1) at Jan 14 12:16:29
+2026-01-14T12:19:50.014281+00:00 mail postfix/anvil[1266]: statistics: max cache size 1 at Jan 14 12:16:29
+2026-01-14T12:21:21.641109+00:00 mail postfix/submission/smtpd[1728]: connect from unknown[172.18.0.1]
+2026-01-14T12:21:21.655635+00:00 mail postfix/submission/smtpd[1728]: A00D7E6DE2: client=unknown[172.18.0.1], sasl_method=PLAIN, sasl_username=testuser@local.test
+2026-01-14T12:21:21.657122+00:00 mail postfix/sender-cleanup/cleanup[1732]: A00D7E6DE2: replace: header MIME-Version: 1.0 from unknown[172.18.0.1]; from=<testuser@local.test> to=<testuser@local.test> proto=ESMTP helo=<[127.0.0.1]>: MIME-Version: 1.0
+2026-01-14T12:21:21.657129+00:00 mail postfix/sender-cleanup/cleanup[1732]: A00D7E6DE2: message-id=<>
+2026-01-14T12:21:21.696492+00:00 mail opendkim[740]: A00D7E6DE2: no signing table match for 'testuser@local.test'
+2026-01-14T12:21:21.697059+00:00 mail opendkim[740]: A00D7E6DE2: no signature data
+2026-01-14T12:21:21.699524+00:00 mail postfix/qmgr[856]: A00D7E6DE2: from=<testuser@local.test>, size=227, nrcpt=1 (queue active)
+2026-01-14T12:21:21.700428+00:00 mail postfix/submission/smtpd[1728]: disconnect from unknown[172.18.0.1] ehlo=1 auth=1 mail=1 rcpt=1 data=1 quit=1 commands=6
+2026-01-14T12:21:21.812260+00:00 mail postfix/smtpd-amavis/smtpd[1735]: connect from localhost[127.0.0.1]
+2026-01-14T12:21:21.816472+00:00 mail postfix/smtpd-amavis/smtpd[1735]: C7522E6DF9: client=localhost[127.0.0.1]
+2026-01-14T12:21:21.818482+00:00 mail postfix/cleanup[1736]: C7522E6DF9: message-id=<DSNg2XMk4ZxW9w6@mail.local.test>
+2026-01-14T12:21:21.821190+00:00 mail postfix/qmgr[856]: C7522E6DF9: from=<>, size=2343, nrcpt=1 (queue active)
+2026-01-14T12:21:21.823362+00:00 mail amavis[906]: (00906-01) Blocked BAD-HEADER-0 {BouncedInbound,Quarantined}, [172.18.0.1]:34344 <testuser@local.test> -> <testuser@local.test>, quarantine: g/badh-g2XMk4ZxW9w6, Queue-ID: A00D7E6DE2, mail_id: g2XMk4ZxW9w6, Hits: -, size: 193, 108 ms
+2026-01-14T12:21:21.825596+00:00 mail postfix/smtp-amavis/smtp[1733]: A00D7E6DE2: to=<testuser@local.test>, relay=127.0.0.1[127.0.0.1]:10024, delay=0.17, delays=0.05/0.01/0/0.11, dsn=2.5.0, status=sent (250 2.5.0 Ok, id=00906-01, BOUNCE)
+2026-01-14T12:21:21.827352+00:00 mail postfix/qmgr[856]: A00D7E6DE2: removed
+2026-01-14T12:21:21.838685+00:00 mail dovecot: lmtp(1738): Connect from local
+2026-01-14T12:21:21.845613+00:00 mail dovecot: lmtp(testuser@local.test)<1738><qKr7MUGKZ2nKBgAAKkcrlA>: sieve: msgid=<DSNg2XMk4ZxW9w6@mail.local.test>: stored mail into mailbox 'INBOX'
+2026-01-14T12:21:21.845855+00:00 mail postfix/lmtp[1737]: C7522E6DF9: to=<testuser@local.test>, relay=mail.local.test[/var/run/dovecot/lmtp], delay=0.03, delays=0.01/0.01/0.01/0.01, dsn=2.0.0, status=sent (250 2.0.0 <testuser@local.test> qKr7MUGKZ2nKBgAAKkcrlA Saved)
+2026-01-14T12:21:21.846061+00:00 mail dovecot: lmtp(1738): Disconnect from local: Logged out (state=READY)
+2026-01-14T12:21:21.846304+00:00 mail postfix/qmgr[856]: C7522E6DF9: removed
+2026-01-14T12:21:30.078322+00:00 mail postfix/smtpd-amavis/smtpd[1272]: timeout after END-OF-MESSAGE from localhost[127.0.0.1]
+2026-01-14T12:21:30.078347+00:00 mail postfix/smtpd-amavis/smtpd[1272]: disconnect from localhost[127.0.0.1] ehlo=1 mail=1 rcpt=1 data=1 commands=4
+2026-01-14T12:24:41.878268+00:00 mail postfix/anvil[1730]: statistics: max connection rate 1/60s for (submission:172.18.0.1) at Jan 14 12:21:21
+2026-01-14T12:24:41.878290+00:00 mail postfix/anvil[1730]: statistics: max connection count 1 for (submission:172.18.0.1) at Jan 14 12:21:21
+2026-01-14T12:24:41.878299+00:00 mail postfix/anvil[1730]: statistics: max cache size 1 at Jan 14 12:21:21
